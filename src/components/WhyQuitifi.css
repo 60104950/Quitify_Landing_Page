@@ -1,0 +1,149 @@
+.why-quitifi {
+  background: linear-gradient(135deg, #2C394B 0%, #1E2A38 100%);
+  padding: 6rem 2rem;
+  color: white;
+}
+
+.why-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.why-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 1rem 0;
+}
+
+.why-subtitle {
+  font-size: 1.25rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 4rem 0;
+}
+
+.comparison-table {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 1.5rem;
+  gap: 1rem;
+}
+
+.header-cell {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+}
+
+.header-cell:first-child {
+  text-align: left;
+}
+
+.header-cell.highlight {
+  color: #00CFC1;
+}
+
+.table-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 1.8rem 1.5rem;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: background 0.3s ease;
+}
+
+.table-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.feature-cell {
+  font-size: 1.05rem;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.value-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.value-cell.highlight {
+  background: rgba(0, 207, 193, 0.1);
+  border-radius: 10px;
+}
+
+.check-icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 3;
+  color: #00CFC1;
+}
+
+.cross-icon {
+  width: 28px;
+  height: 28px;
+  stroke-width: 2.5;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 1024px) {
+  .why-title {
+    font-size: 2.5rem;
+  }
+
+  .table-header,
+  .table-row {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .why-quitifi {
+    padding: 4rem 1rem;
+  }
+
+  .why-title {
+    font-size: 2rem;
+  }
+
+  .why-subtitle {
+    font-size: 1rem;
+  }
+
+  .comparison-table {
+    overflow-x: auto;
+  }
+
+  .table-header,
+  .table-row {
+    min-width: 600px;
+    padding: 1.2rem 1rem;
+  }
+
+  .feature-cell {
+    font-size: 0.9rem;
+  }
+
+  .check-icon,
+  .cross-icon {
+    width: 22px;
+    height: 22px;
+  }
+}

@@ -1,0 +1,137 @@
+.our-team {
+  background: linear-gradient(135deg, #2C394B 0%, #1E2A38 100%);
+  padding: 6rem 2rem;
+  color: white;
+}
+
+.team-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.team-title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0 0 1rem 0;
+}
+
+.team-subtitle {
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 4rem 0;
+}
+
+.founder-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 3rem 2.5rem;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.founder-image {
+  margin: 0 auto 2rem;
+  width: 200px;
+  height: 200px;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(0, 207, 193, 0.2) 0%, rgba(0, 207, 193, 0.05) 100%);
+  border-radius: 50%;
+  border: 4px solid #00CFC1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00CFC1;
+}
+
+.image-placeholder svg {
+  width: 80px;
+  height: 80px;
+}
+
+.founder-name {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: white;
+}
+
+.founder-title {
+  font-size: 1.25rem;
+  color: #00CFC1;
+  margin: 0 0 2rem 0;
+  font-weight: 600;
+}
+
+.founder-bio {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+  margin: 0 0 2.5rem 0;
+  text-align: center;
+}
+
+.btn-linkedin {
+  background: #00CFC1;
+  color: #1E2A38;
+  font-weight: 600;
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn-linkedin:hover {
+  background: #00E5D0;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(0, 207, 193, 0.4);
+}
+
+.linkedin-icon {
+  width: 22px;
+  height: 22px;
+}
+
+@media (max-width: 768px) {
+  .our-team {
+    padding: 4rem 1rem;
+  }
+
+  .team-title {
+    font-size: 2.2rem;
+  }
+
+  .team-subtitle {
+    font-size: 1rem;
+  }
+
+  .founder-card {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .founder-image {
+    width: 160px;
+    height: 160px;
+  }
+
+  .image-placeholder svg {
+    width: 60px;
+    height: 60px;
+  }
+
+  .founder-name {
+    font-size: 1.6rem;
+  }
+
+  .founder-bio {
+    font-size: 1rem;
+  }
+}
